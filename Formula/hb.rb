@@ -2,28 +2,28 @@
 class Hb < Formula
   desc "LINUX DO red packets in the terminal: lafish, Unsnow, LDC and a few games"
   homepage "https://github.com/Aetherfield/hb-cli"
-  version "0.2.4"
+  version "0.2.5"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Aetherfield/hb-cli/releases/download/v0.2.4/hb_0.2.4_darwin_arm64.tar.gz"
-      sha256 "2a0f9cacb1abff50bb029d4cd74e98b35c8cd26567cd742528effa25cd8a30a7"
+      url "https://github.com/Aetherfield/hb-cli/releases/download/v0.2.5/hb_0.2.5_darwin_arm64.tar.gz"
+      sha256 "b75fad3331b11973eadb94fe229f92923695c5bdb6bc16942b3b59e86d89b1f1"
     end
     on_intel do
-      url "https://github.com/Aetherfield/hb-cli/releases/download/v0.2.4/hb_0.2.4_darwin_amd64.tar.gz"
-      sha256 "c85057b9fba9ebceb425ecb1fb8af04395e9351acd87541eab5726212bad2190"
+      url "https://github.com/Aetherfield/hb-cli/releases/download/v0.2.5/hb_0.2.5_darwin_amd64.tar.gz"
+      sha256 "83fc64c925e088a77220c744c00af80d8cc46fe42378c463d18bb211cb4259e1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Aetherfield/hb-cli/releases/download/v0.2.4/hb_0.2.4_linux_arm64.tar.gz"
-      sha256 "80a263742d54c26bf5a8d7286df76068dfb1c67251b87c24f9244eef4455f1ab"
+      url "https://github.com/Aetherfield/hb-cli/releases/download/v0.2.5/hb_0.2.5_linux_arm64.tar.gz"
+      sha256 "925a6dce905b9f1bc0645041bbaee1c907f193c0a4667b2c48fb43cb8e0e5d07"
     end
     on_intel do
-      url "https://github.com/Aetherfield/hb-cli/releases/download/v0.2.4/hb_0.2.4_linux_amd64.tar.gz"
-      sha256 "31d33b3910e9ab8e474b1b276d2b22273ea5a043b906fe6e61a014741b0b793f"
+      url "https://github.com/Aetherfield/hb-cli/releases/download/v0.2.5/hb_0.2.5_linux_amd64.tar.gz"
+      sha256 "2c08375b776738c1b1c132ceda477c51a420f5d2158d04dfe241956cfe0e0682"
     end
   end
 
