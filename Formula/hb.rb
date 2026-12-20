@@ -30,7 +30,7 @@ class Hb < Formula
   def install
     bin.install "hb"
     pkgshare.install "docs", "internal" # the third-party notices and licences
-    generate_completions_from_executable(bin/"hb", "completion", shells: [:bash, :zsh, :fish])
+    generate_completions_from_executable(bin/"hb", "completion")
   end
 
   test do
