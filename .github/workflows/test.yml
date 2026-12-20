@@ -36,7 +36,9 @@ jobs:
           git config --global --add safe.directory '*'
           git checkout -B main
           brew tap aetherfield/tap "$GITHUB_WORKSPACE"
-      - run: brew style aetherfield/tap
+      - name: brew style
+        if: matrix.os == 'macos-latest' # one is enough, and on Intel its tools build from source
+        run: brew style aetherfield/tap
       - run: brew install aetherfield/tap/hb
       - run: brew test aetherfield/tap/hb
       - name: it runs as a person would run it
